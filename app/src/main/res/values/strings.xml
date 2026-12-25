@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MedCore</string>
+    <string name="search_hint">Search all files</string>
+    <string name="privacy_notice">Keep identifiable patient or case photos out unless you have permission and can protect them.</string>
+</resources>
